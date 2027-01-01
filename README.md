@@ -93,17 +93,20 @@ Solo-built e-commerce platform in 5 weeks: auth, cart, wishlist, order-tracking 
 
 ---
 
-### 📊 GitHub activity
+### 📊 GitHub stats
 
 <div align="center">
 
+<!-- GitHub contribution streak -->
+<img height="165" src="https://github-readme-streak-stats-brown-xi.vercel.app/?user=SumitMahajan11&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
+
+<!-- GitHub activity graph -->
+<img src="https://github-readme-activity-graph-sooty.vercel.app/graph?username=SumitMahajan11&theme=github-compact&hide_border=true" width="100%" alt="GitHub activity graph" />
+
+<br><br>
+
+<!-- GitHub contribution snake -->
 <img src="https://raw.githubusercontent.com/SumitMahajan11/SumitMahajan11/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
-
-<br>
-
-<a href="https://github.com/SumitMahajan11">
-View my full GitHub contribution history
-</a>
 
 </div>
 
